@@ -1,0 +1,10 @@
+{
+  "name": "free-name-change-kit",
+  "version": "1.0.0",
+  "description": "Free printable, fillable name-change kit (Markdown + HTML) by Asdale Dynamics, LLC",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
